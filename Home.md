@@ -1,0 +1,2 @@
+Bienvenido a la boludopedia# ## Encontras practicamente nada util
+Andate la puta que te pario 1. > ![te regalo esto](https://cdn.discordapp.com/attachments/308409560870289419/335279664488644619/descarga.jpg)
